@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<theme>
+<version><![CDATA[1.0]]></version>
+<uiVersion>8</uiVersion>
+<author><![CDATA[SHUBH]]></author>
+<designer><![CDATA[SHUBH]]></designer>
+<title><![CDATA[default]]></title>
+<description><![CDATA[default]]></description>
+<authors>
+<author locale="en_US"><![CDATA[SJ_Shubh]]></author>
+<author locale="zh_CN"><![CDATA[SHUBH]]></author>
+</authors>
+<designers>
+<designer locale="en_US"><![CDATA[SJ_Shubh]]></designer>
+<designer locale="zh_CN"><![CDATA[SHUBH]]></designer>
+</designers>
+<titles>
+<title locale="en_US"><![CDATA[Comic Book]]></title>
+<title locale="zh_CN"><![CDATA[default]]></title>
+</titles>
+<descriptions>
+<description locale="en_US"><![CDATA[YouTube : SJ Shubh | https://www.youtube.com/c/SJShubh?sub_confirmation=1
+Telegram : SJ_Shubh | https://t.me/SJ_Shubh
+Download>Apply>Reboot>Done✔
+Enjoy!!! :D
+If you like this type of fonts or Simple fonts then checkout my other fonts.
+Note: Please do note that this is a MIUI V10/11/12 font, don't apply on MIUI 8/9.]]></description>
+<description locale="zh_CN"><![CDATA[default]]></description>
+</descriptions>
+<miuiAdapterVersion/>
+</theme>
